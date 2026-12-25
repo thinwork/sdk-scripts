@@ -1,3 +1,27 @@
+# sdk-scripts
+
+## Objetivo
+SDK público de scripts da Thinwork: utilitários shell/PowerShell para instalação, automação e integração.
+
+## Stack
+Shell | PowerShell
+
+## Imagem
+`ghcr.io/thinwork/sdk-scripts`
+
+## Visibilidade
+Público
+
+## Diretório local
+`C:\ZZ-DevThinwork\DEV\sdk\sdk-scripts`
+
+---
+Thinwork — devthinwork
+
+> Conteúdo migrado de `thinwork/start`.
+
+---
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/img/banner-escuro.svg">
   <img alt="Thinwork start: scripts de preparação para Ubuntu 24.04 LTS" src="docs/img/banner-claro.svg" width="100%">
